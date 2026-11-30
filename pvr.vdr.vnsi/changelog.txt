@@ -1,3 +1,6 @@
+23.0.0
+- Initial Kodi v23 Q release
+
 v22.3.3
 - Updated ANGLE from chromium/3712 to kodi/7258
 
