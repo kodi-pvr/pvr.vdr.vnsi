@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-08-02 19:34+0000\n"
+"PO-Revision-Date: 2026-12-15 03:18+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-vdr-vnsi/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "PVR client to connect VDR to Kodi over the VNSI interface"
@@ -23,7 +23,7 @@ msgstr "Client PVR per connettere VDR a Kodi tramite l'interfaccia VNSI"
 
 msgctxt "Addon Description"
 msgid "VDR frontend; supporting streaming of Live TV & Recordings, EPG, Timers over the VNSI plugin"
-msgstr "Frontend VDR; supporta lo stream e la registrazione di Live TV, EPG e timer tramite il plug-in VNSI"
+msgstr "Frontend VDR; supporta lo streaming e la registrazione di Live TV, EPG e timer tramite il plug-in VNSI"
 
 msgctxt "Addon Disclaimer"
 msgid "This is unstable software! The authors are in no way responsible for failed recordings, incorrect timers, wasted hours, or any other undesirable effects."
@@ -95,7 +95,7 @@ msgstr "Canali HD"
 
 msgctxt "#30017"
 msgid "Country"
-msgstr "Nazione"
+msgstr "Paese"
 
 msgctxt "#30018"
 msgid "Cable Inversion"
@@ -111,7 +111,7 @@ msgstr "Modulazione cavo"
 
 msgctxt "#30021"
 msgid "Terr Inversion"
-msgstr "Inversione terr"
+msgstr "Inversione terrestre"
 
 msgctxt "#30022"
 msgid "Satellite"
@@ -155,7 +155,7 @@ msgstr "Tutti i canali: %i"
 
 msgctxt "#30032"
 msgid "Analog TV"
-msgstr "Tv analogica"
+msgstr "TV analogica"
 
 msgctxt "#30033"
 msgid "Analog Radio"
@@ -175,11 +175,11 @@ msgstr "Ricerca canali - Terminata"
 
 msgctxt "#30037"
 msgid "No device available - exiting"
-msgstr "Nessuno dispositivo disponibile - esco"
+msgstr "Nessun dispositivo disponibile - uscita in corso"
 
 msgctxt "#30038"
 msgid "No DVB-S2 device available - trying fallback to DVB-S"
-msgstr "Non sono disponibili dispositivi DVB-S2 - sto provando a ripiegare su DVB-S"
+msgstr "Nessun dispositivo DVB-S2 disponibile - provo a ripiegare su DVB-S"
 
 msgctxt "#30039"
 msgid "Running"
@@ -187,7 +187,7 @@ msgstr "In esecuzione"
 
 msgctxt "#30040"
 msgid "Stopped"
-msgstr "Fermato"
+msgstr "Interrotto"
 
 msgctxt "#30041"
 msgid "Finished"
@@ -223,11 +223,11 @@ msgstr "Percorso per icone canali"
 
 msgctxt "#30049"
 msgid "VDR Server MAC for Wake-on-LAN"
-msgstr "VDR Server MAC per Wake-on-LAN"
+msgstr "MAC del server VDR per Wake-on-LAN"
 
 msgctxt "#30050"
 msgid "Read chunksize for recordings"
-msgstr "Leggi dimensione del blocco per le registrazioni"
+msgstr "Dimensione blocco di lettura per le registrazioni"
 
 msgctxt "#30100"
 msgid "VDR OSD"
@@ -271,7 +271,7 @@ msgstr "Elenco fornitori consentiti"
 
 msgctxt "#30110"
 msgid "Channel blacklist"
-msgstr "Canali non permessi"
+msgstr "Elenco canali esclusi"
 
 msgctxt "#30111"
 msgid "Channel filters"
@@ -311,7 +311,7 @@ msgstr "Cerca EPG"
 
 msgctxt "#30205"
 msgid "Repeating Child"
-msgstr "Ripetizione bambino"
+msgstr "Ripetizione derivata"
 
 # empty strings from id 30206 to 30299
 msgctxt "#30300"
